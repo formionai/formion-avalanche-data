@@ -1,0 +1,14 @@
+{
+  "name": "formion-avalanche-data",
+  "version": "0.1.0",
+  "description": "Lightweight, key-free TypeScript client for live Avalanche C-Chain DEX flow (LFJ/Trader Joe, Pangolin, Lydia, Thorus) via GeckoTerminal. Normalised pool rows: volume, liquidity, price change & buy/sell pressure.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": { "example": "node --experimental-strip-types src/example.ts" },
+  "keywords": ["avalanche", "avax", "c-chain", "traderjoe", "lfj", "pangolin", "dex", "defi", "analytics", "geckoterminal", "formion"],
+  "author": "Nikola — Formion (formion.ai)",
+  "license": "MIT",
+  "homepage": "https://app.formion.ai/scan/dex-flow?chain=avax",
+  "repository": "github:formionai/formion-avalanche-data"
+}
